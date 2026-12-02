@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator">
+    <header>
+      <div>
+        <p class="tag">SMART TOOLS</p>
+        <h1>Calculator</h1>
+      </div>
+      <div class="status">● ONLINE</div>
+    </header>
+
+    <section class="display">
+      <div id="history" class="history">Ready to calculate</div>
+      <div id="result" class="result">0</div>
+    </section>
+
+    <section class="keys">
+      <button class="special" data-action="clear">AC</button>
+      <button class="special" data-action="delete">DEL</button>
+      <button class="special" data-action="percent">%</button>
+      <button class="operator" data-value="/">÷</button>
+
+      <button data-value="7">7</button>
+      <button data-value="8">8</button>
+      <button data-value="9">9</button>
+      <button class="operator" data-value="*">×</button>
+
+      <button data-value="4">4</button>
+      <button data-value="5">5</button>
+      <button data-value="6">6</button>
+      <button class="operator" data-value="-">−</button>
+
+      <button data-value="1">1</button>
+      <button data-value="2">2</button>
+      <button data-value="3">3</button>
+      <button class="operator" data-value="+">+</button>
+
+      <button class="special" data-action="sign">±</button>
+      <button data-value="0">0</button>
+      <button data-action="decimal">.</button>
+      <button class="equal" data-action="calculate">=</button>
+    </section>
+
+    <footer>Designed with HTML • CSS • JavaScript</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
